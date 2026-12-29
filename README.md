@@ -3,7 +3,7 @@
 ###
 
 <div data-importer="image" align="right">
-  <img data-importer="image" height="200" src=""  />
+  <img data-importer="image" height="200" src="https://www.magnific.com/de/vektoren-kostenlos/farbige-isometrische-programmiererzusammensetzung-mit-softwareentwicklungsbeschreibung-und-mann-sitzen-auf-arbeit_6869595.htm#fromView=search&page=1&position=5&uuid=74cd7c81-1591-4ebb-84b7-8523047096ca&track=ais_hybrid&query=fullstack+developer"  />
 </div>
 
 ###
