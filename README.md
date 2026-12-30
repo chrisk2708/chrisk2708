@@ -1,9 +1,11 @@
-<h1 data-importer="text" align="left">Hello there 👋</h1>
+<!-- <h1 data-importer="text" align="left">Hello there 👋</h1>
 
 ###
+-->
 
-<div data-importer="image" align="right">  
-  <img data-importer="image" height="200" src=".github/workflows/coding.png"  />
+
+<div data-importer="image" align="center">  
+  <img data-importer="image" height="300" src=".github/workflows/Laptop.svg"  />
 </div>
 
 ###
