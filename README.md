@@ -2,7 +2,7 @@
 
 ###
 
-<div data-importer="image" align="right">
+<div data-importer="image" align="right">  
   <img data-importer="image" height="200" src=".github/workflows/coding.png"  />
 </div>
 
@@ -12,7 +12,7 @@
 
 ###
 
-<div data-importer="techs" align="left">
+<div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=html" height="56" alt="html5 logo"  />
   <img width="16" />
   <img src="https://skillicons.dev/icons?i=css" height="56" alt="css logo"  />
